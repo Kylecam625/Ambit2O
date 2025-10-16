@@ -1,0 +1,33 @@
+# Environment
+.env
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+
+# Data
+data/users/
+data/*.db
+data/*.db-journal
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Models
+data/models/*.onnx
+data/models/*.pt
+data/models/*.pth
+
+# Temporary files
+*.tmp
+*.temp
+
